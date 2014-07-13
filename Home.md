@@ -51,43 +51,42 @@ The following sections should be edited....
 
 **Credits: **Who/what helped you during mission development.
 
-[b]Administration:[/b] Any important information you want the admins to know, like when the mission is supposed to end.
+**Administration**: Any important information you want the admins to know, like when the mission is supposed to end.
 
-[b]Execution:[/b]
-[b]- Commander's Intent:[/b] Summary of the Commander's Plan.
-[b]- Movement Plan:[/b] Orders for how units will travel.
-[b]- Fire Support Plan:[/b] Orders for fire support units (air, armor, mortars, etc.).
-[b]- Special Tasks:[/b] Orders for specific units.
+**Execution:**
+**- Commander's Intent:** Summary of the Commander's Plan.
+**- Movement Plan:** Orders for how units will travel.
+**- Fire Support Plan:** Orders for fire support units (air, armor, mortars, etc.).
+**- Special Tasks:** Orders for specific units.
 
-[b]Mission:[/b] Description of the overall mission.
+**Mission:** Description of the overall mission.
 
-[b]Situation:[/b] Summary of the current situation as of the missions start.
-[b]- Enemy Forces:[/b] [color=white]Present enemies.[/color]
-[b]- Friendly Forces:[/b] [color=white]Present friendlies[/color]
+**Situation:** Summary of the current situation as of the missions start.
+**- Enemy Forces:** Present enemies.
+**- Friendly Forces:** Present friendlies
 
 To change the mission name and author, open the description file with notepad.
 
 The following sections should be edited....
 
-[b]onLoadName:[/b] Mission name.
-[b]
-author:[/b] Mission author.
-[/color]
-[color=orange]================================================================================================================================[/color]
+**onLoadName:** Mission name.
+**author:** Mission author.
 
-[color=orange][b]Editing Gear Loadouts:[/b][/color]
+***
 
-[color=white]To change the gear loudouts of units, go to your mission folder, the f folder, and open the assignGear folder. Inside are the gear loadouts of different armies. In this case, we'll use f_assignGear_nato.
-[/color]
+**Editing Gear Loadouts:**
 
-[center][IMG]http://i.imgur.com/T1OslOq.png[/img][/center]
+To change the gear loadouts of units, go to your mission folder, the f folder, and open the assignGear folder. Inside are the gear loadouts of different armies. In this case, we'll use f_assignGear_nato.
 
-[color=white]This picture shows the loadout for the standard rifleman, aswell as other classes that use the same loadout.
+
+![](http://i.imgur.com/T1OslOq.png)
+
+This picture shows the loadout for the standard rifleman, aswell as other classes that use the same loadout.
 
 You can change the primary weapon, it's ammo, and it's attachment.
 
-[color=orange][b]Specific Unit Gear:[/b][/color]
+**Specific Unit Gear:**
 
 Further down are the loadouts for specific units. The NATO Team Leader, for example, is armed with an MXGL with 7 magazines and 5 Gl shells and other equipment like a backpack radio and pair of binoculars. If you wanted to adjust the number of magazines this unit has, simply change the [i]7[/i]. This is also true for GL Shells, grenades, and even items like bandages.
 
-[center][IMG]http://i.imgur.com/06jSM87.png[/img][/center]
+![](http://i.imgur.com/06jSM87.png)
