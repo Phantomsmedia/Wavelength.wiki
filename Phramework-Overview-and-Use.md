@@ -33,9 +33,9 @@ When it opens, you will see units from several different armies. Enable markers 
 
 _Be sure to keep the modules and units next to the "Required Modules" marker. Under no circumstances do you delete these._
 
-![](http://i.imgur.com/jAwcqOv.jpg)
+![](http://i.imgur.com/gDxhH48.jpg)
 
-![](http://i.imgur.com/TRT1ObG.jpg)
+![](http://i.imgur.com/XhK5l7X.jpg)
 
 ================================================================================================================================
 ***
