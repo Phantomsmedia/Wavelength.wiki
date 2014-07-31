@@ -66,7 +66,9 @@ The following sections should be edited....
 **Mission:** Description of the overall mission.
 
 **Situation:** Summary of the current situation as of the missions start.
+
 **- Enemy Forces:** Present enemies.
+
 **- Friendly Forces:** Present friendlies
 
 To change the mission name and author, open the description file with notepad.
@@ -74,6 +76,7 @@ To change the mission name and author, open the description file with notepad.
 The following sections should be edited....
 
 **onLoadName:** Mission name.
+
 **author:** Mission author.
 
 ***
