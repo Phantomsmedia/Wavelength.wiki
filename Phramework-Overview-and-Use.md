@@ -1,17 +1,17 @@
 **PH3 Versions:**
 The latest Stable and Development versions can be found via the [release tab](https://github.com/Phantomsmedia/Phramework/releases) and the [direct download](https://github.com/Phantomsmedia/Phramework/archive/master.zip). 
 
-It is advised that you always use the Development version of PH3, as this is the absolute latest iteration. The Stable version is simply the most recent version that is bug-free. The problem with this, however, is that it may not be using mods that have been added since it's release.
+It is advised that you always use the Development version of Ph3, as this is the absolute latest iteration. The Stable version is simply the most recent version that is bug-free. The problem with this, however, is that it may not be using mods that have been added since it's release.
 
 **Installation:**
 
-Now that you have downloaded the ZIP achive, extract to the desktop and open the folder inside named "Phramework-master". Within the folder is the mission template for PH3; this is identified as F3.Altis. Simply place this folder in....
+Now that you have downloaded the ZIP achive, extract to the desktop and open the folder inside named "Phramework-master". Within the folder is the mission template for Ph3; this is identified as Ph3.VR. Simply place this folder in....
 
 _Documents/Arma 3 - Other Profiles/*playername*/missions_
 
 **Changing Maps & Renaming Missions:**
 
-By default, PH3 is set on the Altis map. This is shown by the folder's extension. To change the map, simply change the extension. To change the mission's name, change "F3" to whatever you desire it to be.
+By default, the template is set on the Virtual Reality map. This is shown by the folder's extension. To change the map, simply change the extension. To change the mission's name, change "Ph3" to whatever you desire it to be.
 
 _Keep in mind however, all missions you wish to submit to the community must be named in the following format:_
 
@@ -27,7 +27,7 @@ PMT_CO48_ISIS_Occupation
 
 **In-Game Editor:**
 
-Once in-game, open up the editor and load up the F3.Altis template.
+Once in-game, open up the editor and load up the Ph3.VR template.
 
 When it opens, you will see units from several different armies. Enable markers to better identify which armies are which. Once you choose an army or armies you want the players to be, delete the rest.
 
