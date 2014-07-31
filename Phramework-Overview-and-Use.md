@@ -113,6 +113,6 @@ The following topics are miscellaneous features that Ph includes.
 
 **Force AI To Use Flashlights:**
 
-If you want the AI in your mission to use flashlights instead of NVGs, you must delete the /*  */ and // below the "// Remove NVGs" line in the init.SQF file. The section is located at the bottom.
+If you want the AI in your mission to use flashlights instead of NVGs, you must delete the four /*  */ and // below the "// Remove NVGs" line in the init.SQF file. The section is located at the bottom.
 
-![](http://i.imgur.com/lToDxli.jpg)
+![](http://i.imgur.com/D1J8u50.jpg)
