@@ -37,7 +37,7 @@ _Be sure to keep the modules and units next to the "Required Modules" marker. Un
 
 ![](http://i.imgur.com/XhK5l7X.jpg)
 
-================================================================================================================================
+
 ***
 
 
@@ -93,3 +93,17 @@ Within the same document, you can change the unit's uniforms.
 Ph3 randomly selects a uniform, vest, and helmet based on what you put under the "Basic clothing" and "Armored vests" lines.
 
 ![](http://i.imgur.com/3xZCCc9.jpg)
+
+
+***
+
+
+**Miscellaneous:**
+
+The following topics are miscellaneous features that Ph includes.
+
+**Force AI To Use Flashlights:**
+
+If you want the AI in your mission to use flashlights instead of NVGs, you must delete the /*  */ and // below the "// Remove NVGs" line in the init.SQF file. The section is located at the bottom.
+
+![](http://i.imgur.com/lToDxli.jpg)
