@@ -54,9 +54,13 @@ The following sections should be edited....
 **Administration**: Any important information you want the admins to know, like when the mission is supposed to end.
 
 **Execution:**
+
 **- Commander's Intent:** Summary of the Commander's Plan.
+
 **- Movement Plan:** Orders for how units will travel.
+
 **- Fire Support Plan:** Orders for fire support units (air, armor, mortars, etc.).
+
 **- Special Tasks:** Orders for specific units.
 
 **Mission:** Description of the overall mission.
