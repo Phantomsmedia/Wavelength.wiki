@@ -78,15 +78,18 @@ The following sections should be edited....
 
 To change the gear loadouts of units, go to your mission folder, the f folder, and open the assignGear folder. Inside are the gear loadouts of different armies. In this case, we'll use f_assignGear_nato.
 
+**Weapons:**
 
-![](http://i.imgur.com/T1OslOq.png)
+You can change what weapons a unit uses according to their class, which is shown above the actual weapon value. The "Standard Rifleman" section, for example, dispenses the weapon of your choice to MMG Assistant Gunners, Assistant Automatic Rifleman, MAT Assistant Gunners, MTR Assistant Gunners, and Riflemen.
 
-This picture shows the loadout for the standard rifleman, aswell as other classes that use the same loadout.
+From here on, it's self-apparent.
 
-You can change the primary weapon, it's ammo, and it's attachment.
+![](http://i.imgur.com/lmfwQOp.jpg)
 
-**Specific Unit Gear:**
+**Uniforms:**
 
-Further down are the loadouts for specific units. The NATO Team Leader, for example, is armed with an MXGL with 7 magazines and 5 Gl shells and other equipment like a backpack radio and pair of binoculars. If you wanted to adjust the number of magazines this unit has, simply change the [i]7[/i]. This is also true for GL Shells, grenades, and even items like bandages.
+Within the same document, you can change the unit's uniforms.
 
-![](http://i.imgur.com/06jSM87.png)
+Ph3 randomly selects a uniform, vest, and helmet based on what you put under the "Basic clothing" and "Armored vests" lines.
+
+![](http://i.imgur.com/3xZCCc9.jpg)
