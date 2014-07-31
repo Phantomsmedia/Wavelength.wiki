@@ -63,7 +63,9 @@ The following sections should be edited....
 
 **- Special Tasks:** Orders for specific units.
 
+
 **Mission:** Description of the overall mission.
+
 
 **Situation:** Summary of the current situation as of the missions start.
 
