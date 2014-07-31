@@ -49,9 +49,9 @@ _It is highly recommended that you download and use [Notepad++](http://notepad-p
 
 The following sections should be edited....
 
-**Credits: **Who/what helped you during mission development.
+**Credits:** Who/what helped you during mission development.
 
-**Administration**: Any important information you want the admins to know, like when the mission is supposed to end.
+**Administration:** Any important information you want the admins to know, like when the mission is supposed to end.
 
 **Execution:**
 
