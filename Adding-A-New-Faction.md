@@ -1,12 +1,6 @@
 Before creating a new faction, it's suggested that you have a decent grasp of the .sqm structure and have [Notepad++](http://notepad-plus-plus.org/) installed. Note that you _do not_ need an understanding of .sqf scripting.
 
-DO NOT create a custom group in Ph3 for a mission!! So many things could go wrong. It needs to be OK'd and added to the main Ph3 first.
-
-To do this, you need a grasp of the .sqm structure, or at least willing to drown yourself in it. You do NOT need an understanding in .sqf scripting, as I have zero. 
-
-You don't need to ask the devs. Do it yourself, make a difference and be such a big help. Factions are REALLY hard for one person to do, when he's doing 20 factions. Doing 1 is rather easy though.
-
-This is something we've done for every faction, bar the initial 4, you see in Ph today. F2 had nearly the same steps. It is hell, but in the end, it is so worth it.
+It is asked that you _do not_ create a faction for a single mission. Ask the Ph Devs if it can be added to the main Phramework first. This is to minimize troubleshooting with the mission later.
 
 Before we embark, these are the steps:
 mission.sqm
