@@ -2,6 +2,8 @@ Before creating a new faction, it's suggested that you have a decent grasp of th
 
 It is asked that you _do not_ create a faction for a single mission. Ask the Ph Devs if it can be added to the main Phramework first. This is to minimize troubleshooting with the mission later.
 
+***
+
 These are the primary steps of the Tutorial:
 
 **mission.sqm**
@@ -17,6 +19,8 @@ These are the primary steps of the Tutorial:
 **create folk_assignGear_(faction)**
 
 **create f_briefing_(faction)**
+
+***
 
 Ask yourself this: 
 
