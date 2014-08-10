@@ -2,14 +2,20 @@ Before creating a new faction, it's suggested that you have a decent grasp of th
 
 It is asked that you _do not_ create a faction for a single mission. Ask the Ph Devs if it can be added to the main Phramework first. This is to minimize troubleshooting with the mission later.
 
-Before we embark, these are the steps:
-mission.sqm
-folk_setGroupIDs.sqf
-fn_folk_assignGear.sqf
-folk_setLocalGroupMarkers.sqf
-briefing.sqf
-create folk_assignGear_(faction)
-create f_briefing_(faction)
+These are the primary steps of the Tutorial:
+**mission.sqm**
+
+**folk_setGroupIDs.sqf**
+
+**fn_folk_assignGear.sqf**
+
+**folk_setLocalGroupMarkers.sqf**
+
+**briefing.sqf**
+
+**create folk_assignGear_(faction)**
+
+**create f_briefing_(faction)**
 
 Ask yourself this: 
 
