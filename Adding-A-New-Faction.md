@@ -1,3 +1,5 @@
+Before creating a new faction, it's suggested that you have a decent grasp of the .sqm structure and have [Notepad++](http://notepad-plus-plus.org/) installed. Note that you _do not_ need an understanding of .sqf scripting.
+
 DO NOT create a custom group in Ph3 for a mission!! So many things could go wrong. It needs to be OK'd and added to the main Ph3 first.
 
 To do this, you need a grasp of the .sqm structure, or at least willing to drown yourself in it. You do NOT need an understanding in .sqf scripting, as I have zero. 
