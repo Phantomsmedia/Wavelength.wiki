@@ -94,30 +94,17 @@ To change the gear loadouts of units, go to your mission folder, the f folder, a
 
 **Weapons:**
 
-You can change what weapons a unit uses according to their class, which is shown above the actual weapon value. The "Standard Rifleman" section, for example, dispenses the weapon of your choice to MMG Assistant Gunners, Assistant Automatic Rifleman, MAT Assistant Gunners, MTR Assistant Gunners, and Riflemen.
+You can change what weapons a unit uses by simply changing the weapon and ammo classnames.
 
-From here on, it's self-apparent.
+This rule applies to every item in the assignGear file.
 
 http://i.imgur.com/LH68ukJ.jpg
 
 **Uniforms:**
 
-Within the same document, you can change the unit's uniforms.
 
-Ph3 randomly selects a uniform, vest, and helmet based on what you put under the "Basic clothing" and "Armored vests" lines.
+Ph3 randomly selects a uniform, vest, and helmet from the pool items you put under the "Basic clothing" and "Armored vests" lines.
+
+Certain units have their own gear which you must specify in the lines below.
 
 http://i.imgur.com/c6QGyik.jpg
-
-
-***
-
-
-**Miscellaneous:**
-
-The following topics are miscellaneous features that Ph includes.
-
-**Force AI To Use Flashlights:**
-
-If you want the AI in your mission to use flashlights instead of NVGs, you must delete the /*  */ and the four // below the "// Remove NVGs" line in the init.SQF file. The section is located at the bottom.
-
-![](http://i.imgur.com/D1J8u50.jpg)
