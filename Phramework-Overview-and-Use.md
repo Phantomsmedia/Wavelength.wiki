@@ -41,9 +41,7 @@ OPFOR = f_assignGear_csat
 
 Now, open up the "Custom Factions" folder. Inside are all the factions we have in the Phramework. Simply open the folder of the faction of your choice, and paste it back in the "assignGear" folder.
 
-
-![](http://i.imgur.com/XhK5l7X.jpg)
-
+http://i.imgur.com/3YSfDhY.jpg
 
 ***
 
@@ -100,7 +98,7 @@ You can change what weapons a unit uses according to their class, which is shown
 
 From here on, it's self-apparent.
 
-![](http://i.imgur.com/lmfwQOp.jpg)
+http://i.imgur.com/LH68ukJ.jpg
 
 **Uniforms:**
 
@@ -108,7 +106,7 @@ Within the same document, you can change the unit's uniforms.
 
 Ph3 randomly selects a uniform, vest, and helmet based on what you put under the "Basic clothing" and "Armored vests" lines.
 
-![](http://i.imgur.com/3xZCCc9.jpg)
+http://i.imgur.com/c6QGyik.jpg
 
 
 ***
